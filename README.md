@@ -25,7 +25,6 @@ Hi there 👋, I'm Sonasri
 
 Languages
 - Python
-- Java
 - SQL
 - JavaScript
 
@@ -35,11 +34,12 @@ Frontend
 - JavaScript
 
 Backend
-- Flask
+- Django
+- RestAPIs
 
 Database
 - MySQL
-- Mongodb
+- Postgresql
 
 Operating System 
 - linux
@@ -66,6 +66,22 @@ Cs fundamentals
 - Operating Systems
 - Computer Networks
 - ## 🚀 Featured Projects
+  
+<!-- QuickLink – Scalable URL Shortener -->
+
+A URL shortening web application that converts long URLs into unique, shareable short links. Implements backend system design concepts such as Redis caching, rate limiting, database optimization, and performance testing.
+
+Tech Stack: Python, Django REST Framework, PostgreSQL, Redis, HTML, CSS, JavaScript, Docker, Locust
+
+Key Features
+- 🔗 Unique 6-character short URL generation
+- 🔐 User registration and token-based authentication
+- ⚡ Redis caching for faster URL redirection
+- 🚦 Rate limiting (20 requests per user per minute)
+- 📊 Click tracking and URL analytics
+- 🗄️ PostgreSQL database integration
+- 🐳 Docker and Docker Compose containerization
+- 📈 Load testing using Locust
 
 ### 🧠 Concept Dependency Visualizer
 
