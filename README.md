@@ -15,8 +15,8 @@ Hi there 👋, I'm Sonasri
 
 - 🌱 Currently in last stage of  Data Structures & Algorithms
 - 📚 Learning System Design(LLD)
-- 💻 Building Full Stack Projects using Flask
-- 🎯 Goal: Become a Software Development Engineer
+- 💻 Building Full Stack Projects using Django
+- 🎯 Goal:To become a Software Development Engineer
 
 🛠️ Tech Stack
 
